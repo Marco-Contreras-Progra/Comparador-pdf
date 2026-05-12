@@ -18,3 +18,10 @@ Modifica las rutas en `agente-pdf.py` y ejecuta:
 `python agente-pdf.py`
 
 se generara una imagen que muestre la interseccion con el diagrama de Venn y en el terminal mostrara los resultado de que tan parecidos son segun su clasificacion.
+
+En el repo se encuentran unos pdf para poder utilizar el comparador:
+Cocina.pdf
+IA.pdf
+Salud con IA.pdf
+
+los cuales Salud con IA.pdf e IA.pdf tiene mucha relacion pero estos no tienen relacion con Cocina.pdf
