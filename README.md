@@ -17,4 +17,4 @@ Este agente compara dos archivos PDF utilizando técnicas de **TF-IDF** para ext
 Modifica las rutas en `agente-pdf.py` y ejecuta:
 `python agente-pdf.py`
 
-se generara una imagen que muestre la interseccion con el diagrama de Venn y en el terminal mostrara los resultado de que tanparecidos son segun su clasificacion.
+se generara una imagen que muestre la interseccion con el diagrama de Venn y en el terminal mostrara los resultado de que tan parecidos son segun su clasificacion.
